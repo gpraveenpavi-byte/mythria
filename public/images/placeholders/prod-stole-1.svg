@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#524333"/>
+      <stop offset="100%" stop-color="#241D16"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  
+        <path d="M252.00000000000003,1032.0 L252.00000000000003,456.0 A198.0,198.0 0 0,1 648.0,456.0 L648.0,1032.0 Z" fill="none" stroke="#E4C082" stroke-opacity="0.35" stroke-width="2"/>
+        <circle cx="450.0" cy="456.0" r="99.0" fill="#E4C082" fill-opacity="0.14"/>
+        
+  <text x="72.0" y="144.0" fill="#E4C082" font-family="Georgia, serif" font-size="28" letter-spacing="4" font-weight="600">ACCESSORIES</text>
+  <text x="450.0" y="624.0" text-anchor="middle" fill="#FAF8F5" font-family="Georgia, serif" font-size="61" letter-spacing="2">PASHMINA</text>
+  <text x="450.0" y="720.0" text-anchor="middle" fill="#E4C082" font-family="sans-serif" font-size="23" letter-spacing="3">HANDLOOM JACQUARD STOLE</text>
+  <text x="828.0" y="1116.0" text-anchor="end" fill="#FAF8F5" fill-opacity="0.55" font-family="Georgia, serif" font-size="22" letter-spacing="5">MYTHRIA</text>
+</svg>

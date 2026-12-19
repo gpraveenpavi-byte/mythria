@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --mythria-ivory: 250 248 245;
+  --mythria-sand: 241 236 228;
+  --mythria-stone: 229 221 208;
+  --mythria-obsidian: 20 20 19;
+  --mythria-charcoal: 44 42 39;
+  --mythria-muted: 111 106 99;
+  --mythria-gold: 184 134 59;
+  --mythria-gold-light: 212 174 106;
+  --mythria-terracotta: 158 71 51;
+  --mythria-sage: 76 99 82;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    max-width: 100%;
+    background-color: rgb(var(--mythria-ivory));
+    color: rgb(var(--mythria-obsidian));
+  }
+
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+    font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+    background-color: rgb(var(--mythria-ivory));
+    color: rgb(var(--mythria-obsidian));
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-cormorant), Georgia, serif;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
+
+/* ==========================================================================
+   MYTHRIA EDITORIAL STOREFRONT ANIMATIONS
+   GPU-composited subtle motion; automatically pauses on hover & honors
+   prefers-reduced-motion.
+   ========================================================================== */
+
+@keyframes mythria-marquee-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+@keyframes mythria-cards-glide {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes mythria-hero-kenburns {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.055);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes mythria-fade-up {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-mythria-ltr {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: mythria-marquee-ltr 34s linear infinite;
+}
+
+.animate-mythria-cards {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: mythria-cards-glide 42s linear infinite;
+}
+
+.animate-mythria-hero {
+  will-change: transform;
+  animation: mythria-hero-kenburns 20s ease-in-out infinite;
+}
+
+.animate-mythria-reveal {
+  animation: mythria-fade-up 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pause-on-hover:hover .animate-mythria-ltr,
+.pause-on-hover:hover .animate-mythria-cards {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mythria-ltr,
+  .animate-mythria-cards,
+  .animate-mythria-hero,
+  .animate-mythria-reveal {
+    animation: none !important;
+    transform: none !important;
+  }
+}

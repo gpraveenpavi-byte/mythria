@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#242A2E"/>
+      <stop offset="100%" stop-color="#131618"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  
+        <rect x="112.00000000000001" y="160.0" width="576.0" height="680.0" fill="none" stroke="#C8A46B" stroke-opacity="0.28" stroke-width="1.5"/>
+        <line x1="400.0" y1="160.0" x2="400.0" y2="840.0" stroke="#C8A46B" stroke-opacity="0.18" stroke-width="1"/>
+        
+  <text x="64.0" y="120.0" fill="#C8A46B" font-family="Georgia, serif" font-size="25" letter-spacing="4" font-weight="600">COLLECTION 01</text>
+  <text x="400.0" y="520.0" text-anchor="middle" fill="#FAF8F5" font-family="Georgia, serif" font-size="54" letter-spacing="2">MEN</text>
+  <text x="400.0" y="600.0" text-anchor="middle" fill="#C8A46B" font-family="sans-serif" font-size="20" letter-spacing="3">TAILORED SHIRTS &amp; KURTAS</text>
+  <text x="736.0" y="930.0" text-anchor="end" fill="#FAF8F5" fill-opacity="0.55" font-family="Georgia, serif" font-size="20" letter-spacing="5">MYTHRIA</text>
+</svg>

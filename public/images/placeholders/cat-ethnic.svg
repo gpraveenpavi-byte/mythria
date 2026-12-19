@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#522A22"/>
+      <stop offset="100%" stop-color="#261310"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  
+        <path d="M224.00000000000003,860.0 L224.00000000000003,380.0 A176.0,176.0 0 0,1 576.0,380.0 L576.0,860.0 Z" fill="none" stroke="#E8C78D" stroke-opacity="0.35" stroke-width="2"/>
+        <circle cx="400.0" cy="380.0" r="88.0" fill="#E8C78D" fill-opacity="0.14"/>
+        
+  <text x="64.0" y="120.0" fill="#E8C78D" font-family="Georgia, serif" font-size="25" letter-spacing="4" font-weight="600">HERITAGE EDIT</text>
+  <text x="400.0" y="520.0" text-anchor="middle" fill="#FAF8F5" font-family="Georgia, serif" font-size="54" letter-spacing="2">ETHNIC</text>
+  <text x="400.0" y="600.0" text-anchor="middle" fill="#E8C78D" font-family="sans-serif" font-size="20" letter-spacing="3">CHANDERI &amp; FESTIVE SETS</text>
+  <text x="736.0" y="930.0" text-anchor="end" fill="#FAF8F5" fill-opacity="0.55" font-family="Georgia, serif" font-size="20" letter-spacing="5">MYTHRIA</text>
+</svg>
